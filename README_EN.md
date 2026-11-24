@@ -74,7 +74,7 @@ Not sure which one? Just describe the problem. It triages first, then decides wh
 | 12 | **HTML reports** | Three single-file templates, double-click to view, print straight to PDF |
 | 13 | **One command, 13 tools** | Four Chinese tools, eight international, plus a generic `.agents/skills` path |
 | 14 | **Install once, get everything** | One skill, not nine plugin packs to pick from |
-| 15 | **14 templates, 15 samples** | Templates say what to fill in; samples show what good looks like, and each ends with why it qualifies |
+| 15 | **15 templates, 15 samples** | Templates say what to fill in; samples show what good looks like, and each ends with why it qualifies |
 | 16 | **27 regression cases** | Run them after a change and see whether behavior broke |
 | 17 | **Machine-readable manifest** | 76 module ids, categories and definitions, for your own scripts |
 | 18 | **Written in Chinese, for Chinese teams** | Not a translation. Biweekly sprints, review meetings, a boss who wants something by Friday |
@@ -137,7 +137,7 @@ Then check what actually landed:
 pm-ai-skill status
 ```
 
-Every location should read `1.2.6 up to date`. If you see `1.0.1 → 1.2.6 update needed`, your tools are still running the old prompt and are missing a lot — **old copies are never updated automatically**. Run `install` again. The old version is backed up to `~/.pm-ai-skill-backup/1.0.1/` before being overwritten.
+Every location should read `1.2.7 up to date`. If you see `1.0.1 → 1.2.7 update needed`, your tools are still running the old prompt and are missing a lot — **old copies are never updated automatically**. Run `install` again. The old version is backed up to `~/.pm-ai-skill-backup/1.0.1/` before being overwritten.
 
 The install is not just a prompt file. Templates, samples, docs and HTML reports land in the same directory (`templates/`, `examples/`, `docs/`, `assets/`), so the model reads the real template instead of reciting one from memory.
 
@@ -237,7 +237,7 @@ Better for a weekly update to your boss or a review pack than a Markdown table.
 
 | Command | Does |
 |---|---|
-| `pm-ai-skill status` | Show which version each tool has. Old copies read `1.0.1 → 1.2.6 update needed` |
+| `pm-ai-skill status` | Show which version each tool has. Old copies read `1.0.1 → 1.2.7 update needed` |
 | `pm-ai-skill install` | Install into every AI tool detected. The old copy is backed up to `~/.pm-ai-skill-backup/` first |
 | `pm-ai-skill template prd` | Fetch a template (14 available) |
 | `pm-ai-skill example grade` | Read a sample (15 available) |
@@ -313,7 +313,7 @@ Templates give the skeleton; samples set the bar. Every sample ends with a short
 ```
 skill-source/   system-prompt.md (core) + manifest.json + triggers.md
 docs/           capabilities · 92 prompts · workflows · tools · survey · FAQ
-templates/      14 templates        examples/   15 samples
+templates/      15 templates        examples/   15 samples
 assets/         3 HTML reports      evals/      27 regression cases
 ```
 
