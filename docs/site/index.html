@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pm-ai-skill · 产品经理干活用的 AI 助手</title>
+<meta name="description" content="pm-ai-skill：76 个模块装进一个 skill，装一次，13 个 AI 工具都能用。先分诊再接活，六视角评审，给产出打分。中文原生，MIT 许可。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="nav-logo">pm-ai-skill <span class="nav-logo-sub">PM AI SKILL</span></div>
+    <nav class="nav-links">
+      <a href="#start">从哪开始</a>
+      <a href="#flows">链路</a>
+      <a href="#modules">模块</a>
+      <a href="#review">评审打分</a>
+      <a href="#install">安装</a>
+      <a href="#limits">边界</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="https://gitee.com/itxinfei/pm-ai-skill">Gitee 仓库</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="badges">
+      <span class="tag">76 个模块</span>
+      <span class="tag">13 种 AI 工具</span>
+      <span class="tag">15 模板 + 15 样例</span>
+      <span class="tag">27 条回归用例</span>
+      <span class="tag">中文原生</span>
+      <span class="tag">MIT</span>
+    </div>
+    <h1>产品经理干活用的 AI 助手</h1>
+    <p class="lead">76 个模块装进一个 skill，装一次，13 个 AI 工具都能用。手上有材料就直接给：它先读再问，不从头盘问；读完给产出打分，能发还是得补哪两处，一句话说清。</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://gitee.com/itxinfei/pm-ai-skill">查看仓库</a>
+      <a class="btn btn-outline" href="#install">怎么装</a>
+    </div>
+    <div class="stats">
+      <div><div class="num">76</div><div class="lab">模块 · 十类</div></div>
+      <div><div class="num">13</div><div class="lab">支持的 AI 工具</div></div>
+      <div><div class="num">15</div><div class="lab">份真实样例</div></div>
+      <div><div class="num">27</div><div class="lab">条回归用例</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="start">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">START</span>
+      <h2>不用记模块名，对着一行找</h2>
+      <p>不知道归哪类就直接说事——它会先分诊，再决定给你结论还是给东西。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>你手上是什么情况</th><th>直接说这句</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>老板丢来一句需求，不知道能不能做</td><td>「这个需求帮我体检一下，该不该做」</td></tr>
+          <tr><td>一堆访谈记录或差评，要提炼</td><td>「这些材料帮我抽出机会点，还有我该问没问到的」</td></tr>
+          <tr><td>竞品上了个新功能，跟不跟</td><td>「拆一下这个功能，跟不跟给结论」</td></tr>
+          <tr><td>要交 PRD / 路线图 / OKR</td><td>「按模板写一份，写完告诉我够不够发」</td></tr>
+          <tr><td>东西写完了，想过一遍</td><td>「六个视角评审，只说会出事的地方」</td></tr>
+          <tr><td>明天上线</td><td>「上线前自查，列阻断项和兜底」</td></tr>
+          <tr><td>留存掉了，要归因</td><td>「数据掉了，按指标树往下查」</td></tr>
+          <tr><td>想涨价、想推上市</td><td>「定价方案 / 上市计划，先给判断再给东西」</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="flows">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">MODES &amp; FLOWS</span>
+      <h2>三种活，三种给法</h2>
+      <p>判断标准只有一句：你要的是一个结论，还是一份能交出去的东西。</p>
+    </div>
+    <div class="card-grid three">
+      <div class="card">
+        <h3>判断类：给结论</h3>
+        <p>「该不该做」「值不值」「是真需求还是客气话」——结论 + 依据，不给文档。</p>
+      </div>
+      <div class="card">
+        <h3>产出类：给东西</h3>
+        <p>「写个 PRD」「排个优先级」「画个路线图」——对着模块出东西。</p>
+      </div>
+      <div class="card">
+        <h3>链路类：走流程</h3>
+        <p>「从头推到能开发」——走链路：需求体检 → PRD → 评审 → 埋点。</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>链路</th><th>什么时候用</th><th>走哪几步</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>A 想法到能开发</td><td>有个新想法要落地</td><td>需求体检 → PRD → 评审 → 改 → 埋点</td></tr>
+          <tr><td>B 版本规划</td><td>需求一堆，不知道先做哪个</td><td>需求池 → 排序 → 路线图</td></tr>
+          <tr><td>C 数据掉了</td><td>留存、转化下坡</td><td>看数 → 归因 → 实验 → 埋点 → 复盘</td></tr>
+          <tr><td>D 做一轮调研</td><td>想知道用户到底怎么想</td><td>目标 → 校正问题 → 问卷/访谈 → 分析 → 转需求</td></tr>
+          <tr><td>E 竞品驱动立项</td><td>竞品做了个东西，要不要跟</td><td>竞品拆解 → 该不该跟 → 接 A</td></tr>
+          <tr><td>F 上线前自查</td><td>明天就发</td><td>Pre-mortem → 走查 → 埋点核验 → 灰度</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="notice">
+      硬规则只有一条：上一步的产出必须是下一步的合法输入，接不上说明这一步没做完。走链路不失控：开始前先报价几步；每步交接不超过 10 行；随时能停，停下不是半成品。
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tools">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">TOOLS</span>
+      <h2>一份配置，装进 13 种工具</h2>
+      <p>安装脚本自动扫本机装了哪些工具，有几个装几个；一份配置逐份拷到各工具目录，改一处不用改十三处。</p>
+    </div>
+    <div class="card-grid three">
+      <div class="card">
+        <h3>国产 4 个</h3>
+        <div class="chips">
+          <span class="chip">WorkBuddy</span>
+          <span class="chip">TraeCode CN</span>
+          <span class="chip">Trae</span>
+          <span class="chip">豆包</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>国外 8 个</h3>
+        <div class="chips">
+          <span class="chip">Claude Code</span>
+          <span class="chip">Codex</span>
+          <span class="chip">Gemini CLI</span>
+          <span class="chip">Cursor</span>
+          <span class="chip">Windsurf</span>
+          <span class="chip">Kiro</span>
+          <span class="chip">OpenCode</span>
+          <span class="chip">Continue</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>通用</h3>
+        <div class="chips">
+          <span class="chip">Cline</span>
+          <span class="chip">Roo Code</span>
+          <span class="chip">.agents/skills 约定</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="modules">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">MODULES</span>
+      <h2>76 个模块，十类全覆盖</h2>
+      <p>需求 → 调研 → 竞品 → 策略 → 方案 → 文档 → 协作 → 数据 → 商用 → 成长。每个模块的适用场景见仓库《能力清单》，配套提问 92 条见《提示词库》。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>类</th><th>数量</th><th>模块</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>需求发现与优先级</td><td>8</td><td>RICE · MoSCoW · Kano · Impact-Effort · JTBD · Working Backwards · 需求澄清 5 问 · 访谈解析</td></tr>
+          <tr><td>用户调研</td><td>11</td><td>用户分层 · 问卷设计 · 深度访谈 · 可用性测试 · A/B 测试 · NPS/CSAT/CES · 焦点小组 · 日记研究 · 卡片分类 · 反馈聚类 · 行为数据分析</td></tr>
+          <tr><td>竞品与市场</td><td>9</td><td>机会解决方案树 · 竞品分析 · 市场空白 · 切换动力 · TAM/SAM/SOM · 竞品功能拆解 · 产品定位 · 战略三件套 · 厂商调研</td></tr>
+          <tr><td>策略与规划</td><td>8</td><td>产品愿景 · 项目立项流程 · OKR · 路线图 · Sprint 规划 · 赌注评估 · 商业模式画布 · 北极星指标</td></tr>
+          <tr><td>方案设计</td><td>7</td><td>产品架构 · User Story · 用户旅程地图 · 思维导图 · 故事板 · 画图实操指南 · Excalidraw 输出</td></tr>
+          <tr><td>文档输出</td><td>5</td><td>PRD · 业务案例一页纸 · 发布说明 · 功能规格说明 · 需求评审准备</td></tr>
+          <tr><td>协作沟通</td><td>9</td><td>会议纪要 · 干系人地图 · Pre-mortem · 风险与延期沟通 · 问题追踪与升级 · 销售赋能 · 增长飞轮 · 用户画像 · 和开发对齐</td></tr>
+          <tr><td>数据与度量</td><td>7</td><td>数据分析 · 指标层级 · HEART · AI 产品度量 · RICE 复盘 · PMF · 延迟成本</td></tr>
+          <tr><td>商用与增长</td><td>7</td><td>定价策略 · AARRR · RARRA · 单位经济模型 · GTM · 客户成功 · 项目复盘</td></tr>
+          <tr><td>自我迭代与成长</td><td>5</td><td>反馈学习 · 个人案例库 · 成长追踪 · 错误复盘 · 提示词自我优化</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="review">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">REVIEW &amp; SCORE</span>
+      <h2>六个视角轮流挑刺，给已有的东西打分</h2>
+      <p>按阻断 / 重要 / 建议分三级，结论三档：能上、有条件能上、不能上。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>视角</th><th>盯什么</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>产品</td><td>目标清不清楚、范围有没有蔓延、值不值</td></tr>
+          <tr><td>研发</td><td>能不能做、接口清不清、要多久</td></tr>
+          <tr><td>测试</td><td>怎么验、异常路径、边界在哪</td></tr>
+          <tr><td>设计</td><td>交互一致、空状态、有没有反馈</td></tr>
+          <tr><td>运营</td><td>埋点、灰度、回滚</td></tr>
+          <tr><td>法务</td><td>隐私、合规、内容审核</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>手上是什么</th><th>查什么（每项 0-3 分）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>PRD</td><td>问题定义、目标与验收、范围边界、依赖与风险、埋点</td></tr>
+          <tr><td>竞品分析</td><td>结论先行、证据可查、差距量化、动作建议</td></tr>
+          <tr><td>数据复盘</td><td>假设明确、口径一致、归因分层、下一步具体</td></tr>
+          <tr><td>立项申请</td><td>市场判断、模型可信、资源匹配、风险与退出条件</td></tr>
+          <tr><td>访谈记录</td><td>样本交代、原声摘录、聚类有据、机会可验</td></tr>
+          <tr><td>上线计划</td><td>灰度规则、回滚条件、责任到人、指标观测</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="notice notice-warning">
+      有一项 0 分，直接判不能发；结论只有三档：能发 / 补两处再发 / 重写。反过来同样守规矩：能发就说能发，最多两条加分项——挑刺挑多了，下次没人找你。材料太糙时先列缺口，不硬评。
+    </div>
+    <div class="card-grid three">
+      <div class="card">
+        <h3><code>asset report</code></h3>
+        <p>汇报页：一句话结论、指标卡、进度、风险表。给老板看的周报。</p>
+      </div>
+      <div class="card">
+        <h3><code>asset review</code></h3>
+        <p>评审页：六视角评分、问题分级、分歧点两列对比。评审会发的材料。</p>
+      </div>
+      <div class="card">
+        <h3><code>asset grade</code></h3>
+        <p>打分页：结论三档、维度分数点阵、扣分挂原文引用、必须补的几处。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="install">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">INSTALL</span>
+      <h2>一条命令装上</h2>
+      <p>装完不只是提示词：模板、样例、文档、HTML 报告都在同一个目录下，AI 要取模板时直接读原件。</p>
+    </div>
+    <pre class="code-block"><code>npm i -g @itxinfei/pm-ai-skill &amp;&amp; pm-ai-skill install
+
+# 不想全局装，用 npx 跑一次
+npx @itxinfei/pm-ai-skill install</code></pre>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>方式</th><th>怎么装</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Windows</td><td><code>irm https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.ps1 | iex</code></td></tr>
+          <tr><td>macOS / Linux</td><td><code>curl -fsSL https://gitee.com/itxinfei/pm-ai-skill/raw/main/install.sh | bash</code></td></tr>
+          <tr><td>发行包</td><td>下载最新 zip，解压后 <code>node bin/index.js install</code></td></tr>
+          <tr><td>什么都不装</td><td>把 <code>system-prompt.md</code> 粘进任意 AI 的系统提示词</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="notice">
+      装完跑 <code>pm-ai-skill status</code>，每个位置都显示最新版本才算装对。<strong>旧版不会自动更新</strong>，要更新再跑一次 <code>install</code>；覆盖前旧版会备份到 <code>~/.pm-ai-skill-backup/</code>，装坏了能退回去。
+    </div>
+  </div>
+</section>
+
+<section class="section" id="commands">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">COMMANDS</span>
+      <h2>常用命令</h2>
+      <p>平时不用记命令，说人话就行；这些是 CLI 里实际存在的入口。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>命令</th><th>干什么</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>pm-ai-skill status</code></td><td>看每个工具里装的是哪一版</td></tr>
+          <tr><td><code>pm-ai-skill install</code></td><td>装到本机检测到的所有 AI 工具</td></tr>
+          <tr><td><code>pm-ai-skill template prd</code></td><td>取模板（14 个）</td></tr>
+          <tr><td><code>pm-ai-skill example grade</code></td><td>看样例（15 份）</td></tr>
+          <tr><td><code>pm-ai-skill doc prompt</code></td><td>查文档（能力 / 提示词 / 工作流 / FAQ 等）</td></tr>
+          <tr><td><code>pm-ai-skill flow "一句话需求"</code></td><td>一次出三份：需求体检卡、PRD 骨架、飞书导入稿</td></tr>
+          <tr><td><code>pm-ai-skill deliver feishu 你的.md</code></td><td>转成飞书能直接导入的稿子，并挑出会变形的表格、标题、列表</td></tr>
+          <tr><td><code>pm-ai-skill score all 输出目录</code></td><td>27 条用例打分，同一批输出跑两次分数一样</td></tr>
+          <tr><td><code>pm-ai-skill asset report</code></td><td>导 HTML（report / review / grade）</td></tr>
+          <tr><td><code>pm-ai-skill eval</code></td><td>看 27 条行为回归用例，带 id 看单条</td></tr>
+          <tr><td><code>pm-ai-skill manifest</code></td><td>导机器可读清单，给脚本和自己的小工具用</td></tr>
+          <tr><td><code>pm-ai-skill info</code></td><td>看版本和装了哪些工具</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">LIMITS</span>
+      <h2>它做不到什么</h2>
+      <p>README 自己列的边界，比广告词有用。</p>
+    </div>
+    <div class="card">
+      <ul class="card-list">
+        <li><strong>不给数字结论</strong>：市场多大、能涨几个点，自己算；它给算法和拆解方式。</li>
+        <li><strong>不替你做决策</strong>：给依据和风险清单，拍板的是你。</li>
+        <li><strong>不保证输出对</strong>：涉及钱、法务、安全必须人工复核。</li>
+        <li><strong>不懂你的公司</strong>：组织政治、历史包袱它不知道。</li>
+        <li><strong>不写生产代码</strong>：能画原型、能给接口约定，写不了代码。</li>
+        <li><strong>不覆盖</strong>：定价落地、投放策略、算法选型、特定行业合规、B 端复杂销售链路。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>
+      仓库：<a href="https://gitee.com/itxinfei/pm-ai-skill">gitee.com/itxinfei/pm-ai-skill</a>
+      　GitHub 镜像：<a href="https://github.com/itxinfei/pm-ai-skill">github.com/itxinfei/pm-ai-skill</a>
+    </div>
+    <div>作者：心飞为你飞（itxinfei） · MIT</div>
+  </div>
+</footer>
+
+</body>
+</html>
