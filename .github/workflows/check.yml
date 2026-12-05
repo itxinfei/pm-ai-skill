@@ -14,7 +14,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '24'
+          node-version: '24.16.0'
       - name: 安装依赖
         run: npm install --no-audit --no-fund
 
