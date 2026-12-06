@@ -347,3 +347,12 @@ MIT License · itxinfei (心飞为你飞)
 [GitHub](https://github.com/itxinfei/pm-ai-skill) · [Gitee](https://gitee.com/itxinfei/pm-ai-skill) · [Issues](https://github.com/itxinfei/pm-ai-skill/issues)
 
 </div>
+
+## Contact
+
+Questions, bug reports, cooperation and commercial licensing — reach me directly:
+
+- Email: [747011882@qq.com](mailto:747011882@qq.com)
+- QQ: 747011882 · QQ group: [661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
+- WeChat official account: 心飞为你飞
+- Gitee: [gitee.com/itxinfei](https://gitee.com/itxinfei) · GitHub: [github.com/itxinfei](https://github.com/itxinfei)
