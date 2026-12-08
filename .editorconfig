@@ -1,28 +1,38 @@
-# EditorConfig 统一编辑规范
-# https://editorconfig.org
-
 root = true
 
-[*]
+# ===== 全局 =====
 charset = utf-8
 end_of_line = lf
 insert_final_newline = true
 trim_trailing_whitespace = true
+
+# ===== Java / XML / Groovy（tab 缩进） =====
+[*.{java,kt,kts,xml,xsd,groovy,jsp,properties}]
+indent_style = tab
+indent_size = 4
+continuation_indent_size = 8
+
+# ===== 前端 2-space 缩进 =====
+[*.{js,jsx,ts,tsx,vue,html,css,scss,less,json,md}]
 indent_style = space
 indent_size = 2
 
-[*.md]
-# Markdown 里行尾两个空格是有意义的换行，不要自动裁掉
-trim_trailing_whitespace = false
+# ===== Python 4-space =====
+[*.py]
+indent_style = space
+indent_size = 4
 
-[*.{js,json}]
+# ===== Shell / Dockerfile / YAML（2-space + 强制 LF） =====
+[*.{sh,bash,ps1,Dockerfile,dockerfile,Dockerfile.*,yml,yaml}]
+indent_style = space
 indent_size = 2
-
-[*.ps1]
-end_of_line = crlf
-
-[*.sh]
 end_of_line = lf
 
-[Makefile]
+# ===== SQL =====
+[*.sql]
 indent_style = tab
+indent_size = 4
+
+# ===== 特殊：Markdown 不 trim trailing（表格对齐用空格）=====
+[*.md]
+trim_trailing_whitespace = false
